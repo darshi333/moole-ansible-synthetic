@@ -1,0 +1,2 @@
+- name: Deliberately malformed parser fixture
+  ansible.builtin.debug: [unterminated

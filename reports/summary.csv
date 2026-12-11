@@ -1,0 +1,15 @@
+rule_id,total_cases,fn-challenge,fp-challenge,not-applicable,role-variable,selector-boundary,semantic-extra,suppressed,tn-target,tp-target,unknown,TP,TN,FP,FN,expected_UNKNOWN,unexpected_UNKNOWN,not_applicable,expected_SKIPPED,unexpected_SKIPPED,missing_execution,parsing_errors,loading_errors,evaluation_errors,expected_not_selected,unresolved_detection_gaps,discrepancies
+MOOLE2_CR_ANSIBLE_1,37,5,5,7,0,1,5,1,5,5,3,14,11,0,0,3,0,7,1,0,0,0,0,0,2,0,0
+MOOLE2_CR_ANSIBLE_2,61,5,5,3,28,1,5,1,5,5,3,24,19,0,0,13,0,3,1,0,0,0,0,0,2,0,0
+MOOLE2_CR_ANSIBLE_3,30,5,5,4,0,1,0,1,5,5,4,10,10,0,0,4,0,4,1,0,0,0,0,0,3,0,0
+MOOLE2_CR_ANSIBLE_4,38,5,5,3,0,1,10,1,5,5,3,18,12,0,0,3,0,3,1,0,0,0,0,0,2,0,0
+MOOLE2_CR_ANSIBLE_5,37,5,5,3,0,1,9,1,5,5,3,17,12,0,0,3,0,3,1,0,0,0,0,0,2,0,0
+MOOLE2_CR_ANSIBLE_6,37,5,5,3,0,1,9,1,5,5,3,17,12,0,0,3,0,3,1,0,0,0,0,0,2,0,0
+MOOLE_CR_ANSIBLE_1,33,5,5,2,0,1,6,1,5,5,3,14,12,0,0,3,0,2,1,0,0,0,0,0,2,0,0
+MOOLE_CR_ANSIBLE_2,34,5,5,2,0,1,7,1,5,5,3,15,12,0,0,3,0,2,1,0,0,0,0,0,2,0,0
+MOOLE_CR_ANSIBLE_3,34,5,5,3,0,1,6,1,5,5,3,14,12,0,0,3,0,3,1,0,0,0,0,0,2,0,0
+MOOLE_CR_ANSIBLE_4,32,5,5,1,0,1,6,1,5,5,3,14,12,0,0,3,0,1,1,0,0,0,0,0,2,0,0
+MOOLE_CR_ANSIBLE_5,38,5,5,3,0,1,10,1,5,5,3,17,13,0,0,3,0,3,1,0,0,0,0,0,2,0,0
+MOOLE_CR_ANSIBLE_6,38,5,5,3,0,1,10,1,5,5,3,17,13,0,0,3,0,3,1,0,0,0,0,0,2,0,0
+MOOLE_CR_AWS_88,29,5,5,3,0,1,0,1,5,5,4,9,10,0,0,4,1,3,1,0,0,0,0,0,2,1,1
+OVERALL,478,65,65,40,28,13,83,13,65,65,41,200,160,0,0,51,1,40,13,0,0,0,0,0,27,1,1
