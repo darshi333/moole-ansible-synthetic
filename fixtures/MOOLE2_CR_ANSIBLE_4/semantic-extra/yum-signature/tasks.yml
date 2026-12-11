@@ -1,0 +1,5 @@
+- name: MOOLE2_CR_ANSIBLE_4__semantic-extra__yum-signature
+  ansible.builtin.yum:
+    name: synthetic-package
+    state: present
+    disable_gpg_check: true

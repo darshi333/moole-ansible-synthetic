@@ -1,0 +1,18 @@
+- name: Synthetic recovery wrapper
+  block:
+  - name: Read-only probe
+    ansible.builtin.debug:
+      msg: synthetic
+  always:
+  - name: MOOLE2_CR_ANSIBLE_3__fp-challenge__action-cleanup
+    block:
+    - name: Synthetic change
+      ansible.builtin.file:
+        path: /tmp/moole-synthetic-state
+        state: touch
+    always:
+    - name: Action cleanup
+      action:
+        module: ansible.builtin.file
+        path: /tmp/moole-synthetic-state
+        state: absent

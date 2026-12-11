@@ -1,0 +1,12 @@
+- name: Synthetic play wrapper
+  hosts: synthetic_hosts
+  gather_facts: false
+  pre_tasks:
+  - name: MOOLE2_CR_ANSIBLE_3__fn-challenge__nested-unrecovered
+    block:
+    - name: Inner block
+      block:
+      - name: Synthetic change
+        ansible.builtin.file:
+          path: /tmp/moole-synthetic-state
+          state: touch

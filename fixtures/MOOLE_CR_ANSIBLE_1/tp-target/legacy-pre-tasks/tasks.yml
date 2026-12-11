@@ -1,0 +1,8 @@
+- name: Synthetic play wrapper
+  hosts: synthetic_hosts
+  gather_facts: false
+  pre_tasks:
+  - name: MOOLE_CR_ANSIBLE_1__tp-target__legacy-pre-tasks
+    ansible.legacy.uri:
+      url: https://service.example.invalid/resource
+      validate_certs: 'no'

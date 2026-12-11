@@ -1,0 +1,7 @@
+- name: MOOLE_CR_ANSIBLE_3__fn-challenge__task-default-insecure
+  ansible.builtin.yum:
+    name: https://packages.example.invalid/synthetic.rpm
+    state: present
+  module_defaults:
+    ansible.builtin.yum:
+      validate_certs: false

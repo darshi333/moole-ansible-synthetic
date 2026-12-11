@@ -1,0 +1,11 @@
+- name: Separate block
+  vars:
+    download_url: http://service.example.invalid/x
+  block:
+  - name: Read-only
+    ansible.builtin.debug:
+      msg: synthetic
+- name: MOOLE2_CR_ANSIBLE_2__role-variable__sibling-isolation
+  ansible.builtin.get_url:
+    url: '{{ download_url }}'
+    dest: /tmp/moole-synthetic-artifact

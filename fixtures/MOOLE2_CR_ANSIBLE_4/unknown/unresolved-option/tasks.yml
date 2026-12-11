@@ -1,0 +1,5 @@
+- name: MOOLE2_CR_ANSIBLE_4__unknown__unresolved-option
+  ansible.builtin.dnf:
+    name: synthetic-package
+    state: present
+    disable_gpg_check: '{{ unresolved_setting }}'

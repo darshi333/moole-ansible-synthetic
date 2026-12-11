@@ -1,0 +1,7 @@
+- name: MOOLE_CR_ANSIBLE_2__tn-target__task-module-defaults
+  ansible.builtin.get_url:
+    url: https://service.example.invalid/resource
+    dest: /tmp/moole-synthetic-artifact
+  module_defaults:
+    ansible.builtin.get_url:
+      validate_certs: true

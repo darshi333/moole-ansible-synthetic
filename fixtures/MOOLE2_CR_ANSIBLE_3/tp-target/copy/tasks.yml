@@ -1,0 +1,10 @@
+- name: Synthetic play wrapper
+  hosts: synthetic_hosts
+  gather_facts: false
+  tasks:
+  - name: MOOLE2_CR_ANSIBLE_3__tp-target__copy
+    block:
+    - name: Synthetic change
+      ansible.builtin.copy:
+        dest: /tmp/moole-synthetic-state
+        content: synthetic

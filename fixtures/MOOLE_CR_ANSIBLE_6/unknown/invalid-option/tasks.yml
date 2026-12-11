@@ -1,0 +1,5 @@
+- name: MOOLE_CR_ANSIBLE_6__unknown__invalid-option
+  ansible.builtin.apt:
+    name: synthetic-package
+    state: present
+    force: not-a-boolean

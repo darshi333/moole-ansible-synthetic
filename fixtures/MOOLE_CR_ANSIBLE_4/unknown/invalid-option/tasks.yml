@@ -1,0 +1,5 @@
+- name: MOOLE_CR_ANSIBLE_4__unknown__invalid-option
+  ansible.builtin.yum:
+    name: synthetic-package
+    state: present
+    sslverify: not-a-boolean

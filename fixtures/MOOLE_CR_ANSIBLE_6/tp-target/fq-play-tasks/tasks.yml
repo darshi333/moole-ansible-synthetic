@@ -1,0 +1,9 @@
+- name: Synthetic play wrapper
+  hosts: synthetic_hosts
+  gather_facts: false
+  tasks:
+  - name: MOOLE_CR_ANSIBLE_6__tp-target__fq-play-tasks
+    ansible.builtin.apt:
+      name: synthetic-package
+      state: present
+      force: true

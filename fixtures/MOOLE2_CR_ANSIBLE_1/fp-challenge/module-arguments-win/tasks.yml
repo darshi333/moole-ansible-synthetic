@@ -1,0 +1,5 @@
+- name: MOOLE2_CR_ANSIBLE_1__fp-challenge__module-arguments-win
+  ansible.builtin.uri:
+    url: https://service.example.invalid/resource
+  args:
+    url: http://service.example.invalid/resource

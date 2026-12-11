@@ -1,0 +1,8 @@
+- name: Synthetic block wrapper
+  block:
+  - name: MOOLE2_CR_ANSIBLE_4__tn-target__args-secure
+    ansible.builtin.dnf: null
+    args:
+      name: synthetic-package
+      state: present
+      disable_gpg_check: false

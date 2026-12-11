@@ -1,0 +1,5 @@
+- name: MOOLE2_CR_ANSIBLE_5__tp-target__short-mapping
+  dnf:
+    name: synthetic-package
+    state: present
+    sslverify: false

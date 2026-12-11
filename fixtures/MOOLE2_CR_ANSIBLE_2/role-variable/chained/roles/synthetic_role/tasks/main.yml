@@ -1,0 +1,4 @@
+- name: MOOLE2_CR_ANSIBLE_2__role-variable__chained
+  ansible.builtin.get_url:
+    url: '{{ download_url }}'
+    dest: /tmp/moole-synthetic-artifact

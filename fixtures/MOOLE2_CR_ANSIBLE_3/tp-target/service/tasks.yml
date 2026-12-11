@@ -1,0 +1,10 @@
+- name: Synthetic play wrapper
+  hosts: synthetic_hosts
+  gather_facts: false
+  pre_tasks:
+  - name: MOOLE2_CR_ANSIBLE_3__tp-target__service
+    block:
+    - name: Synthetic change
+      ansible.builtin.service:
+        name: synthetic-service
+        state: started

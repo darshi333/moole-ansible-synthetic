@@ -1,0 +1,11 @@
+- name: Synthetic recovery wrapper
+  block:
+  - name: Read-only probe
+    ansible.builtin.debug:
+      msg: synthetic
+  always:
+  - name: MOOLE_CR_ANSIBLE_6__fn-challenge__always-context
+    apt:
+      name: synthetic-package
+      state: present
+      force: true

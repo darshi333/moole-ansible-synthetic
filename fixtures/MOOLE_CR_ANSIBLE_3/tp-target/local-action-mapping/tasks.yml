@@ -1,0 +1,10 @@
+- name: Synthetic play wrapper
+  hosts: synthetic_hosts
+  gather_facts: false
+  handlers:
+  - name: MOOLE_CR_ANSIBLE_3__tp-target__local-action-mapping
+    local_action:
+      module: yum
+      name: https://packages.example.invalid/synthetic.rpm
+      state: present
+      validate_certs: false

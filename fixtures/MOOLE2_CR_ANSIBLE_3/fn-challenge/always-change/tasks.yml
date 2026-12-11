@@ -1,0 +1,12 @@
+- name: Synthetic recovery wrapper
+  block:
+  - name: Read-only probe
+    ansible.builtin.debug:
+      msg: synthetic
+  always:
+  - name: MOOLE2_CR_ANSIBLE_3__fn-challenge__always-change
+    block:
+    - name: Synthetic change
+      ansible.builtin.service:
+        name: synthetic-service
+        state: started

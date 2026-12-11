@@ -1,0 +1,7 @@
+- name: MOOLE2_CR_ANSIBLE_5__tn-target__task-module-defaults
+  ansible.builtin.dnf:
+    name: synthetic-package
+    state: present
+  module_defaults:
+    ansible.builtin.dnf:
+      sslverify: true

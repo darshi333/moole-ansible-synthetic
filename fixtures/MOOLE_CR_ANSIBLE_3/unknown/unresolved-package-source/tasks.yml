@@ -1,0 +1,5 @@
+- name: MOOLE_CR_ANSIBLE_3__unknown__unresolved-package-source
+  ansible.builtin.yum:
+    name: '{{ unresolved_rpm_source }}'
+    state: present
+    validate_certs: false

@@ -1,0 +1,10 @@
+- name: Synthetic play wrapper
+  hosts: synthetic_hosts
+  gather_facts: false
+  handlers:
+  - name: MOOLE_CR_ANSIBLE_6__tp-target__local-action-mapping
+    local_action:
+      module: apt
+      name: synthetic-package
+      state: present
+      force: true

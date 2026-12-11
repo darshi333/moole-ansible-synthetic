@@ -1,0 +1,4 @@
+- name: MOOLE2_CR_ANSIBLE_2__suppressed__inline-exception # checkov:skip=MOOLE2_CR_ANSIBLE_2:Synthetic documented exception
+  ansible.builtin.get_url:
+    url: http://service.example.invalid/resource
+    dest: /tmp/moole-synthetic-artifact

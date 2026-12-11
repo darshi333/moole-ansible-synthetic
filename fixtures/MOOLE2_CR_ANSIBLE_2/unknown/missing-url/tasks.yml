@@ -1,0 +1,3 @@
+- name: MOOLE2_CR_ANSIBLE_2__unknown__missing-url
+  ansible.builtin.get_url:
+    dest: /tmp/moole-synthetic-artifact

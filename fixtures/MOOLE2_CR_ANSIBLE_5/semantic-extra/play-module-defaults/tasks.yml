@@ -1,0 +1,11 @@
+- name: MOOLE2_CR_ANSIBLE_5__semantic-extra__play-module-defaults
+  hosts: synthetic_hosts
+  gather_facts: false
+  module_defaults:
+    ansible.builtin.dnf:
+      sslverify: false
+  tasks:
+  - name: Synthetic child
+    ansible.builtin.dnf:
+      name: synthetic-package
+      state: present

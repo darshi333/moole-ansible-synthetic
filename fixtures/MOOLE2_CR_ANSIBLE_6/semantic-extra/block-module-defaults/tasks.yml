@@ -1,0 +1,9 @@
+- name: MOOLE2_CR_ANSIBLE_6__semantic-extra__block-module-defaults
+  module_defaults:
+    ansible.builtin.dnf:
+      validate_certs: false
+  block:
+  - name: Synthetic child
+    ansible.builtin.dnf:
+      name: https://packages.example.invalid/synthetic.rpm
+      state: present

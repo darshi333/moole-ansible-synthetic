@@ -1,0 +1,9 @@
+- name: Synthetic play wrapper
+  hosts: synthetic_hosts
+  gather_facts: false
+  post_tasks:
+  - name: MOOLE2_CR_ANSIBLE_4__tn-target__legacy-secure-string
+    ansible.legacy.dnf:
+      name: synthetic-package
+      state: present
+      disable_gpg_check: 'off'

@@ -1,0 +1,7 @@
+- name: Synthetic play wrapper
+  hosts: synthetic_hosts
+  gather_facts: false
+  tasks:
+  - name: MOOLE_CR_ANSIBLE_1__tn-target__real-default-or-fixed-scheme
+    ansible.builtin.uri:
+      url: https://service.example.invalid/resource

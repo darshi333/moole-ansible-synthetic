@@ -1,0 +1,7 @@
+- name: MOOLE2_CR_ANSIBLE_4__tn-target__task-module-defaults
+  ansible.builtin.dnf:
+    name: synthetic-package
+    state: present
+  module_defaults:
+    ansible.builtin.dnf:
+      disable_gpg_check: false

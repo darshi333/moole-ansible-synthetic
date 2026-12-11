@@ -1,0 +1,9 @@
+- name: Synthetic play wrapper
+  hosts: synthetic_hosts
+  gather_facts: false
+  tasks:
+  - name: MOOLE2_CR_ANSIBLE_5__tp-target__fq-play-tasks
+    ansible.builtin.dnf:
+      name: synthetic-package
+      state: present
+      sslverify: false

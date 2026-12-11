@@ -1,0 +1,4 @@
+- name: MOOLE2_CR_ANSIBLE_3__unknown__include-tasks
+  block:
+  - name: Unknown tasks
+    ansible.builtin.include_tasks: not-loaded.yml

@@ -1,0 +1,2 @@
+- name: MOOLE_CR_ANSIBLE_2__fp-challenge__action-string-secure
+  action: ansible.builtin.get_url url=https://service.example.invalid/resource dest=/tmp/moole-synthetic-artifact validate_certs=true

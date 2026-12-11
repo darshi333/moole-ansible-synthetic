@@ -1,0 +1,5 @@
+- name: MOOLE2_CR_ANSIBLE_2__semantic-extra__loopback-get-url
+  ansible.builtin.get_url:
+    url: http://127.0.0.1/x
+    dest: /tmp/moole-synthetic-artifact
+    use_proxy: false

@@ -1,0 +1,4 @@
+- name: MOOLE2_CR_ANSIBLE_2__semantic-extra__templated-http
+  ansible.builtin.get_url:
+    url: http://{{ synthetic_host }}/x
+    dest: /tmp/moole-synthetic-artifact

@@ -1,0 +1,5 @@
+- name: MOOLE_CR_ANSIBLE_5__unknown__unresolved-option
+  ansible.builtin.apt:
+    name: synthetic-package
+    state: present
+    allow_unauthenticated: '{{ unresolved_setting }}'

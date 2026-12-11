@@ -1,0 +1,4 @@
+- name: MOOLE2_CR_ANSIBLE_2__semantic-extra__mixed-http
+  ansible.builtin.get_url:
+    url: HtTp://service.example.invalid/x
+    dest: /tmp/moole-synthetic-artifact

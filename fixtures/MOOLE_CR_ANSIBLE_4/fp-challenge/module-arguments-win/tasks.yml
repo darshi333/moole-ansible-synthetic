@@ -1,0 +1,7 @@
+- name: MOOLE_CR_ANSIBLE_4__fp-challenge__module-arguments-win
+  ansible.builtin.yum:
+    name: synthetic-package
+    state: present
+    sslverify: true
+  args:
+    sslverify: false

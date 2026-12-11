@@ -1,0 +1,6 @@
+- name: MOOLE2_CR_ANSIBLE_5__unknown__unresolved-repositories
+  ansible.builtin.dnf:
+    name: synthetic-package
+    state: present
+    sslverify: false
+    disablerepo: '{{ unresolved_repositories }}'

@@ -1,0 +1,4 @@
+- name: MOOLE_CR_ANSIBLE_1__suppressed__inline-exception # checkov:skip=MOOLE_CR_ANSIBLE_1:Synthetic documented exception
+  ansible.builtin.uri:
+    url: https://service.example.invalid/resource
+    validate_certs: false

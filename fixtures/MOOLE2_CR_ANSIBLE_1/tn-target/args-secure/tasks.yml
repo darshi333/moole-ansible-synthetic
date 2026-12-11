@@ -1,0 +1,6 @@
+- name: Synthetic block wrapper
+  block:
+  - name: MOOLE2_CR_ANSIBLE_1__tn-target__args-secure
+    ansible.builtin.uri: null
+    args:
+      url: https://service.example.invalid/resource

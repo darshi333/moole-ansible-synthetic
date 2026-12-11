@@ -1,0 +1,7 @@
+- name: MOOLE_CR_ANSIBLE_5__semantic-extra__command-argv
+  ansible.builtin.command:
+    argv:
+    - apt-get
+    - install
+    - synthetic-package
+    - --allow-unauthenticated

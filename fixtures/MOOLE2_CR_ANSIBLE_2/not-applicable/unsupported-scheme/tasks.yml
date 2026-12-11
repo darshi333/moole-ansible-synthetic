@@ -1,0 +1,4 @@
+- name: MOOLE2_CR_ANSIBLE_2__not-applicable__unsupported-scheme
+  ansible.builtin.get_url:
+    url: sftp://service.example.invalid/resource
+    dest: /tmp/moole-synthetic-artifact

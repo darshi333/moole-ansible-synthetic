@@ -1,0 +1,7 @@
+- name: MOOLE2_CR_ANSIBLE_4__fp-challenge__module-arguments-win
+  ansible.builtin.dnf:
+    name: synthetic-package
+    state: present
+    disable_gpg_check: false
+  args:
+    disable_gpg_check: true

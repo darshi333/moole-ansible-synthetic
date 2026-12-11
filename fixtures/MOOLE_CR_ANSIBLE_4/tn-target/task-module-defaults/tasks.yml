@@ -1,0 +1,7 @@
+- name: MOOLE_CR_ANSIBLE_4__tn-target__task-module-defaults
+  ansible.builtin.yum:
+    name: synthetic-package
+    state: present
+  module_defaults:
+    ansible.builtin.yum:
+      sslverify: true

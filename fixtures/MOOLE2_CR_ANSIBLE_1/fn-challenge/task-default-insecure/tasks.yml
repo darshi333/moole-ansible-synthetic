@@ -1,0 +1,5 @@
+- name: MOOLE2_CR_ANSIBLE_1__fn-challenge__task-default-insecure
+  ansible.builtin.uri: {}
+  module_defaults:
+    ansible.builtin.uri:
+      url: http://service.example.invalid/resource

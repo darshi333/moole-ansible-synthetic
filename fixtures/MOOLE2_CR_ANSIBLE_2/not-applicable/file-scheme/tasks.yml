@@ -1,0 +1,4 @@
+- name: MOOLE2_CR_ANSIBLE_2__not-applicable__file-scheme
+  get_url:
+    url: file:///tmp/moole-synthetic-source
+    dest: /tmp/moole-synthetic-artifact

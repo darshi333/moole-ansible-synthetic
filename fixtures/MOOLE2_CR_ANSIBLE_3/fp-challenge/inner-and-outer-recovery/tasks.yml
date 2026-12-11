@@ -1,0 +1,16 @@
+- name: MOOLE2_CR_ANSIBLE_3__fp-challenge__inner-and-outer-recovery
+  block:
+  - name: Inner change
+    block:
+    - name: Synthetic change
+      ansible.builtin.file:
+        path: /tmp/moole-synthetic-state
+        state: touch
+    rescue:
+    - &id001
+      name: Synthetic cleanup
+      ansible.builtin.file:
+        path: /tmp/moole-synthetic-state
+        state: absent
+  always:
+  - *id001

@@ -1,0 +1,5 @@
+- name: MOOLE2_CR_ANSIBLE_6__semantic-extra__ansible-builtin-dnf5
+  ansible.builtin.dnf5:
+    name: https://packages.example.invalid/synthetic.rpm
+    state: present
+    validate_certs: false

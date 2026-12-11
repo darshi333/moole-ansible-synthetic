@@ -1,0 +1,8 @@
+- name: Synthetic block wrapper
+  block:
+  - name: MOOLE_CR_ANSIBLE_5__tn-target__args-secure
+    ansible.builtin.apt: null
+    args:
+      name: synthetic-package
+      state: present
+      allow_unauthenticated: false

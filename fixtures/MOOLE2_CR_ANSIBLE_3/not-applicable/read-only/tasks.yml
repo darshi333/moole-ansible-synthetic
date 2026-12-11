@@ -1,0 +1,5 @@
+- name: MOOLE2_CR_ANSIBLE_3__not-applicable__read-only
+  block:
+  - name: Inspect state
+    ansible.builtin.stat:
+      path: /tmp/moole-synthetic-state

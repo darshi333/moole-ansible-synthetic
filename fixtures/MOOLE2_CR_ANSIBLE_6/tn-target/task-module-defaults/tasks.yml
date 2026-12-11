@@ -1,0 +1,7 @@
+- name: MOOLE2_CR_ANSIBLE_6__tn-target__task-module-defaults
+  ansible.builtin.dnf:
+    name: https://packages.example.invalid/synthetic.rpm
+    state: present
+  module_defaults:
+    ansible.builtin.dnf:
+      validate_certs: true

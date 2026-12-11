@@ -1,0 +1,3 @@
+- name: MOOLE2_CR_ANSIBLE_1__unknown__invalid-option
+  ansible.builtin.uri:
+    url: not-a-url

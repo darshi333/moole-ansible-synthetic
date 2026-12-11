@@ -1,0 +1,4 @@
+- name: MOOLE2_CR_ANSIBLE_1__semantic-extra__loopback-can-redirect
+  ansible.builtin.uri:
+    url: http://127.0.0.1/x
+    follow_redirects: all

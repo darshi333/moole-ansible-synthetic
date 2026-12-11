@@ -1,0 +1,10 @@
+- name: Synthetic play wrapper
+  hosts: synthetic_hosts
+  gather_facts: false
+  handlers:
+  - name: MOOLE2_CR_ANSIBLE_4__fp-challenge__unrelated-option
+    ansible.builtin.dnf:
+      name: synthetic-package
+      state: present
+      disable_gpg_check: false
+      allow_downgrade: true

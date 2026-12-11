@@ -1,0 +1,9 @@
+- name: MOOLE_CR_ANSIBLE_2__semantic-extra__block-module-defaults
+  module_defaults:
+    ansible.builtin.get_url:
+      validate_certs: false
+  block:
+  - name: Synthetic child
+    ansible.builtin.get_url:
+      url: https://service.example.invalid/resource
+      dest: /tmp/moole-synthetic-artifact

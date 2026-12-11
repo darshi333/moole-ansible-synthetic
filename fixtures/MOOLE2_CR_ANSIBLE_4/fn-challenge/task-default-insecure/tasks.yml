@@ -1,0 +1,7 @@
+- name: MOOLE2_CR_ANSIBLE_4__fn-challenge__task-default-insecure
+  ansible.builtin.dnf:
+    name: synthetic-package
+    state: present
+  module_defaults:
+    ansible.builtin.dnf:
+      disable_gpg_check: true

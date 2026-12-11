@@ -1,0 +1,5 @@
+- name: MOOLE2_CR_ANSIBLE_1__not-applicable__verified-loopback-ipv6
+  ansible.builtin.uri:
+    url: http://[::1]/x
+    use_proxy: false
+    follow_redirects: none

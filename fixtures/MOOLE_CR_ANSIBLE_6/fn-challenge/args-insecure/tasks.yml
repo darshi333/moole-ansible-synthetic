@@ -1,0 +1,6 @@
+- name: MOOLE_CR_ANSIBLE_6__fn-challenge__args-insecure
+  ansible.builtin.apt: null
+  args:
+    name: synthetic-package
+    state: present
+    force: true

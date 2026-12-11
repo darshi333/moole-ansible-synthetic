@@ -1,0 +1,6 @@
+- name: MOOLE_CR_ANSIBLE_3__fn-challenge__args-insecure
+  ansible.builtin.yum: null
+  args:
+    name: https://packages.example.invalid/synthetic.rpm
+    state: present
+    validate_certs: false

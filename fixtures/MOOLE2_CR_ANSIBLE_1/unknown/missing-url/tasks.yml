@@ -1,0 +1,2 @@
+- name: MOOLE2_CR_ANSIBLE_1__unknown__missing-url
+  ansible.builtin.uri: {}

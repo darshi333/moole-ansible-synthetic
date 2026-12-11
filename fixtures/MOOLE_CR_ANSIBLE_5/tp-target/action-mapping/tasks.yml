@@ -1,0 +1,10 @@
+- name: Synthetic play wrapper
+  hosts: synthetic_hosts
+  gather_facts: false
+  post_tasks:
+  - name: MOOLE_CR_ANSIBLE_5__tp-target__action-mapping
+    action:
+      module: ansible.builtin.apt
+      name: synthetic-package
+      state: present
+      allow_unauthenticated: true

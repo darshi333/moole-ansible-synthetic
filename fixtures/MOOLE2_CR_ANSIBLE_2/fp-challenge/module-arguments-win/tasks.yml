@@ -1,0 +1,6 @@
+- name: MOOLE2_CR_ANSIBLE_2__fp-challenge__module-arguments-win
+  ansible.builtin.get_url:
+    url: https://service.example.invalid/resource
+    dest: /tmp/moole-synthetic-artifact
+  args:
+    url: http://service.example.invalid/resource

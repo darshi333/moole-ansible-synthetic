@@ -1,0 +1,5 @@
+- name: MOOLE_CR_ANSIBLE_4__semantic-extra__integer-zero
+  ansible.builtin.yum:
+    name: synthetic-package
+    state: present
+    sslverify: 0

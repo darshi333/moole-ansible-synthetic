@@ -1,0 +1,5 @@
+- name: MOOLE_CR_ANSIBLE_6__unknown__unresolved-option
+  ansible.builtin.apt:
+    name: synthetic-package
+    state: present
+    force: '{{ unresolved_setting }}'

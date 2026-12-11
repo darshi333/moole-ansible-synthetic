@@ -1,0 +1,13 @@
+- name: Recovered outer block
+  block:
+  - name: MOOLE2_CR_ANSIBLE_3__not-applicable__inherited-recovery
+    block:
+    - name: Synthetic change
+      ansible.builtin.file:
+        path: /tmp/moole-synthetic-state
+        state: touch
+  rescue:
+  - name: Synthetic cleanup
+    ansible.builtin.file:
+      path: /tmp/moole-synthetic-state
+      state: absent

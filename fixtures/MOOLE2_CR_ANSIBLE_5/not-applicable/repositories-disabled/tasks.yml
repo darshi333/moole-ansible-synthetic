@@ -1,0 +1,6 @@
+- name: MOOLE2_CR_ANSIBLE_5__not-applicable__repositories-disabled
+  ansible.builtin.dnf:
+    name: synthetic-package
+    state: present
+    sslverify: false
+    disablerepo: '*'

@@ -1,0 +1,10 @@
+- name: Synthetic play wrapper
+  hosts: synthetic_hosts
+  gather_facts: false
+  handlers:
+  - name: MOOLE_CR_ANSIBLE_4__fp-challenge__unrelated-option
+    ansible.builtin.yum:
+      name: synthetic-package
+      state: present
+      sslverify: true
+      allow_downgrade: true

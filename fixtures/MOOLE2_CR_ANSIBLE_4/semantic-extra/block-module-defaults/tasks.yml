@@ -1,0 +1,9 @@
+- name: MOOLE2_CR_ANSIBLE_4__semantic-extra__block-module-defaults
+  module_defaults:
+    ansible.builtin.dnf:
+      disable_gpg_check: true
+  block:
+  - name: Synthetic child
+    ansible.builtin.dnf:
+      name: synthetic-package
+      state: present

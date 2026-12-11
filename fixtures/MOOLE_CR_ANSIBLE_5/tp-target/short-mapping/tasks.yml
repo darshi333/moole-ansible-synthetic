@@ -1,0 +1,5 @@
+- name: MOOLE_CR_ANSIBLE_5__tp-target__short-mapping
+  apt:
+    name: synthetic-package
+    state: present
+    allow_unauthenticated: true

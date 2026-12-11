@@ -1,0 +1,8 @@
+- name: Synthetic play wrapper
+  hosts: synthetic_hosts
+  gather_facts: false
+  tasks:
+  - name: MOOLE2_CR_ANSIBLE_6__tn-target__real-default-or-fixed-scheme
+    ansible.builtin.dnf:
+      name: https://packages.example.invalid/synthetic.rpm
+      state: present

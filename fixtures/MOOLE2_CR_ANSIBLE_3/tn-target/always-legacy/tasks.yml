@@ -1,0 +1,15 @@
+- name: Synthetic play wrapper
+  hosts: synthetic_hosts
+  gather_facts: false
+  post_tasks:
+  - name: MOOLE2_CR_ANSIBLE_3__tn-target__always-legacy
+    block:
+    - name: Synthetic change
+      ansible.legacy.file:
+        path: /tmp/moole-synthetic-state
+        state: touch
+    always:
+    - name: Synthetic cleanup
+      ansible.builtin.file:
+        path: /tmp/moole-synthetic-state
+        state: absent

@@ -1,0 +1,5 @@
+- name: MOOLE2_CR_ANSIBLE_4__unknown__invalid-option
+  ansible.builtin.dnf:
+    name: synthetic-package
+    state: present
+    disable_gpg_check: not-a-boolean

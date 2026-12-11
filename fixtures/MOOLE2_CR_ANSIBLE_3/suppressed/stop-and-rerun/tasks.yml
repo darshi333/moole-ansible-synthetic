@@ -1,0 +1,6 @@
+- name: MOOLE2_CR_ANSIBLE_3__suppressed__stop-and-rerun # checkov:skip=MOOLE2_CR_ANSIBLE_3:Synthetic documented exception
+  block:
+  - name: Synthetic change
+    ansible.builtin.file:
+      path: /tmp/moole-synthetic-state
+      state: touch

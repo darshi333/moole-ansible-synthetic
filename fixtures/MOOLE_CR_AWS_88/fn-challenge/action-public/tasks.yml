@@ -1,0 +1,8 @@
+- name: MOOLE_CR_AWS_88__fn-challenge__action-public
+  action:
+    module: amazon.aws.ec2_instance
+    image_id: ami-00000000000000000
+    instance_type: t3.micro
+    state: present
+    network:
+      assign_public_ip: true

@@ -1,0 +1,11 @@
+- name: Synthetic recovery wrapper
+  block:
+  - name: Read-only probe
+    ansible.builtin.debug:
+      msg: synthetic
+  always:
+  - name: MOOLE_CR_ANSIBLE_2__fn-challenge__always-context
+    get_url:
+      url: https://service.example.invalid/resource
+      dest: /tmp/moole-synthetic-artifact
+      validate_certs: false

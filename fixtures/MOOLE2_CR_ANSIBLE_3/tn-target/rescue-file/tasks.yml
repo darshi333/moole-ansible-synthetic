@@ -1,0 +1,11 @@
+- name: MOOLE2_CR_ANSIBLE_3__tn-target__rescue-file
+  block:
+  - name: Synthetic change
+    ansible.builtin.file:
+      path: /tmp/moole-synthetic-state
+      state: touch
+  rescue:
+  - name: Synthetic cleanup
+    ansible.builtin.file:
+      path: /tmp/moole-synthetic-state
+      state: absent

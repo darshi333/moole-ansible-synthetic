@@ -1,0 +1,6 @@
+- name: MOOLE_CR_ANSIBLE_2__semantic-extra__https-checksum
+  ansible.builtin.get_url:
+    url: ftp://service.example.invalid/x
+    dest: /tmp/moole-synthetic-artifact
+    validate_certs: false
+    checksum: sha256:https://checksums.example.invalid/x.sha256

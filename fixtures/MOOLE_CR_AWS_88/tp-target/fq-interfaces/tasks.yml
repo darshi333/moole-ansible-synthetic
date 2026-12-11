@@ -1,0 +1,12 @@
+- name: Synthetic play wrapper
+  hosts: synthetic_hosts
+  gather_facts: false
+  tasks:
+  - name: MOOLE_CR_AWS_88__tp-target__fq-interfaces
+    amazon.aws.ec2_instance:
+      image_id: ami-00000000000000000
+      instance_type: t3.micro
+      state: present
+      network_interfaces:
+      - device_index: 0
+        assign_public_ip: true

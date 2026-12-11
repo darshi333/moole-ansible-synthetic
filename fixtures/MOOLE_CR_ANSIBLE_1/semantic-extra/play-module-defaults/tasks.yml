@@ -1,0 +1,10 @@
+- name: MOOLE_CR_ANSIBLE_1__semantic-extra__play-module-defaults
+  hosts: synthetic_hosts
+  gather_facts: false
+  module_defaults:
+    ansible.builtin.uri:
+      validate_certs: false
+  tasks:
+  - name: Synthetic child
+    ansible.builtin.uri:
+      url: https://service.example.invalid/resource

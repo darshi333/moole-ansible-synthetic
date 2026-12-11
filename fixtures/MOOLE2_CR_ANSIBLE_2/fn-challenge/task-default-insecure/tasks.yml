@@ -1,0 +1,6 @@
+- name: MOOLE2_CR_ANSIBLE_2__fn-challenge__task-default-insecure
+  ansible.builtin.get_url:
+    dest: /tmp/moole-synthetic-artifact
+  module_defaults:
+    ansible.builtin.get_url:
+      url: http://service.example.invalid/resource

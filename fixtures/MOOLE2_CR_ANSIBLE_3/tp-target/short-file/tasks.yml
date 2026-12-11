@@ -1,0 +1,10 @@
+- name: Synthetic play wrapper
+  hosts: synthetic_hosts
+  gather_facts: false
+  handlers:
+  - name: MOOLE2_CR_ANSIBLE_3__tp-target__short-file
+    block:
+    - name: Synthetic change
+      file:
+        path: /tmp/moole-synthetic-state
+        state: touch

@@ -1,0 +1,7 @@
+- name: MOOLE_CR_ANSIBLE_3__fp-challenge__module-arguments-win
+  ansible.builtin.yum:
+    name: https://packages.example.invalid/synthetic.rpm
+    state: present
+    validate_certs: true
+  args:
+    validate_certs: false

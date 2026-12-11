@@ -1,0 +1,10 @@
+- name: Synthetic play wrapper
+  hosts: synthetic_hosts
+  gather_facts: false
+  handlers:
+  - name: MOOLE2_CR_ANSIBLE_4__tp-target__local-action-mapping
+    local_action:
+      module: dnf
+      name: synthetic-package
+      state: present
+      disable_gpg_check: true

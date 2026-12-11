@@ -1,0 +1,4 @@
+- name: MOOLE2_CR_ANSIBLE_4__not-applicable__cache-only
+  ansible.builtin.dnf:
+    disable_gpg_check: true
+    update_cache: true

@@ -1,0 +1,9 @@
+- name: MOOLE_CR_ANSIBLE_4__semantic-extra__block-module-defaults
+  module_defaults:
+    ansible.builtin.yum:
+      sslverify: false
+  block:
+  - name: Synthetic child
+    ansible.builtin.yum:
+      name: synthetic-package
+      state: present

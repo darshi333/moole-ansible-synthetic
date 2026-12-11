@@ -1,0 +1,5 @@
+- name: MOOLE_CR_ANSIBLE_2__not-applicable__non-tls-transfer
+  ansible.builtin.get_url:
+    url: ftp://service.example.invalid/x
+    dest: /tmp/moole-synthetic-artifact
+    validate_certs: false

@@ -1,0 +1,5 @@
+- name: MOOLE_CR_ANSIBLE_6__semantic-extra__upper-false
+  ansible.builtin.apt:
+    name: synthetic-package
+    state: present
+    force: 'FALSE'

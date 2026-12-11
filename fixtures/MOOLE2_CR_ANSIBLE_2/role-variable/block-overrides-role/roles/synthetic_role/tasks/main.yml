@@ -1,0 +1,8 @@
+- name: Block scope
+  vars:
+    download_url: https://service.example.invalid/x
+  block:
+  - name: MOOLE2_CR_ANSIBLE_2__role-variable__block-overrides-role
+    ansible.builtin.get_url:
+      url: '{{ download_url }}'
+      dest: /tmp/moole-synthetic-artifact

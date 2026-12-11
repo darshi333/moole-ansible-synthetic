@@ -1,0 +1,6 @@
+- name: MOOLE_CR_AWS_88__unknown__malformed-network
+  amazon.aws.ec2_instance:
+    image_id: ami-00000000000000000
+    instance_type: t3.micro
+    state: present
+    network: invalid-network-shape

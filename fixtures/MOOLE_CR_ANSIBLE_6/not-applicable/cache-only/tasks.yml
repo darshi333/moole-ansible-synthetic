@@ -1,0 +1,4 @@
+- name: MOOLE_CR_ANSIBLE_6__not-applicable__cache-only
+  ansible.builtin.apt:
+    force: true
+    update_cache: true

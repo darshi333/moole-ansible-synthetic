@@ -1,0 +1,5 @@
+- name: MOOLE_CR_ANSIBLE_2__semantic-extra__integer-one
+  ansible.builtin.get_url:
+    url: https://service.example.invalid/resource
+    dest: /tmp/moole-synthetic-artifact
+    validate_certs: 1

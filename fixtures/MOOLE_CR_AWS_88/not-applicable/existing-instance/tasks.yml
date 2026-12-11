@@ -1,0 +1,6 @@
+- name: MOOLE_CR_AWS_88__not-applicable__existing-instance
+  amazon.aws.ec2_instance:
+    instance_ids:
+    - i-00000000000000000
+    network:
+      assign_public_ip: true

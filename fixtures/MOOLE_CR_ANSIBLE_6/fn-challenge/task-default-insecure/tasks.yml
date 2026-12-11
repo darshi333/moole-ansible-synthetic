@@ -1,0 +1,7 @@
+- name: MOOLE_CR_ANSIBLE_6__fn-challenge__task-default-insecure
+  ansible.builtin.apt:
+    name: synthetic-package
+    state: present
+  module_defaults:
+    ansible.builtin.apt:
+      force: true

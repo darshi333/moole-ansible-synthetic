@@ -1,0 +1,5 @@
+- name: MOOLE_CR_ANSIBLE_5__suppressed__inline-exception # checkov:skip=MOOLE_CR_ANSIBLE_5:Synthetic documented exception
+  ansible.builtin.apt:
+    name: synthetic-package
+    state: present
+    allow_unauthenticated: true

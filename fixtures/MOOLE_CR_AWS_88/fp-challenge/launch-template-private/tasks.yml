@@ -1,0 +1,12 @@
+- name: Synthetic recovery wrapper
+  block:
+  - name: Read-only probe
+    ansible.builtin.debug:
+      msg: synthetic
+  always:
+  - name: MOOLE_CR_AWS_88__fp-challenge__launch-template-private
+    amazon.aws.ec2_instance:
+      launch_template:
+        id: lt-00000000000000000
+      network:
+        assign_public_ip: false

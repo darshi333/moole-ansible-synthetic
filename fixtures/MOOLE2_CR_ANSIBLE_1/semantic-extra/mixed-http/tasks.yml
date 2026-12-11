@@ -1,0 +1,3 @@
+- name: MOOLE2_CR_ANSIBLE_1__semantic-extra__mixed-http
+  ansible.builtin.uri:
+    url: HtTp://service.example.invalid/x

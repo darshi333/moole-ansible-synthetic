@@ -1,0 +1,5 @@
+- name: MOOLE_CR_ANSIBLE_6__tn-target__explicit-secure
+  apt:
+    name: synthetic-package
+    state: present
+    force: false

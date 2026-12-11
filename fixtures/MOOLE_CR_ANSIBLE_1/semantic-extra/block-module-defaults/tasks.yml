@@ -1,0 +1,8 @@
+- name: MOOLE_CR_ANSIBLE_1__semantic-extra__block-module-defaults
+  module_defaults:
+    ansible.builtin.uri:
+      validate_certs: false
+  block:
+  - name: Synthetic child
+    ansible.builtin.uri:
+      url: https://service.example.invalid/resource

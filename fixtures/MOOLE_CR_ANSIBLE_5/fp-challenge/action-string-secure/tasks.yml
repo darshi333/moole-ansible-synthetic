@@ -1,0 +1,2 @@
+- name: MOOLE_CR_ANSIBLE_5__fp-challenge__action-string-secure
+  action: ansible.builtin.apt name=synthetic-package state=present allow_unauthenticated=false

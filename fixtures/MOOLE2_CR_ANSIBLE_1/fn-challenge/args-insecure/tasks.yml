@@ -1,0 +1,4 @@
+- name: MOOLE2_CR_ANSIBLE_1__fn-challenge__args-insecure
+  ansible.builtin.uri: null
+  args:
+    url: http://service.example.invalid/resource

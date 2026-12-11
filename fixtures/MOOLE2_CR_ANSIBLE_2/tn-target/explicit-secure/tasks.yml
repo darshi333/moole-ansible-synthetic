@@ -1,0 +1,4 @@
+- name: MOOLE2_CR_ANSIBLE_2__tn-target__explicit-secure
+  get_url:
+    url: https://service.example.invalid/resource
+    dest: /tmp/moole-synthetic-artifact

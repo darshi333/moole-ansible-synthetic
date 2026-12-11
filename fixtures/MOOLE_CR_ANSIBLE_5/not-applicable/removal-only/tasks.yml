@@ -1,0 +1,5 @@
+- name: MOOLE_CR_ANSIBLE_5__not-applicable__removal-only
+  ansible.builtin.apt:
+    name: synthetic-package
+    state: absent
+    allow_unauthenticated: true

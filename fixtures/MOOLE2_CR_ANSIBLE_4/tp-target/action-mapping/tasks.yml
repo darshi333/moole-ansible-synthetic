@@ -1,0 +1,10 @@
+- name: Synthetic play wrapper
+  hosts: synthetic_hosts
+  gather_facts: false
+  post_tasks:
+  - name: MOOLE2_CR_ANSIBLE_4__tp-target__action-mapping
+    action:
+      module: ansible.builtin.dnf
+      name: synthetic-package
+      state: present
+      disable_gpg_check: true

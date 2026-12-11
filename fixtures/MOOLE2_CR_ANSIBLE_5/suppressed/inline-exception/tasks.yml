@@ -1,0 +1,5 @@
+- name: MOOLE2_CR_ANSIBLE_5__suppressed__inline-exception # checkov:skip=MOOLE2_CR_ANSIBLE_5:Synthetic documented exception
+  ansible.builtin.dnf:
+    name: synthetic-package
+    state: present
+    sslverify: false

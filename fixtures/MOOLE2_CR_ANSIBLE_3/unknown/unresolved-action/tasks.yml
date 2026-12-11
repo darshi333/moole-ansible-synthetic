@@ -1,0 +1,4 @@
+- name: MOOLE2_CR_ANSIBLE_3__unknown__unresolved-action
+  block:
+  - name: Unknown module
+    action: '{{ synthetic_module }}'

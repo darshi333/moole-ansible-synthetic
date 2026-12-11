@@ -1,0 +1,4 @@
+- name: MOOLE_CR_ANSIBLE_1__unknown__http-may-upgrade
+  ansible.builtin.uri:
+    url: http://service.example.invalid/x
+    validate_certs: false

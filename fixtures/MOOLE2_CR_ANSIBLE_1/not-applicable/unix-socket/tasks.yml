@@ -1,0 +1,4 @@
+- name: MOOLE2_CR_ANSIBLE_1__not-applicable__unix-socket
+  ansible.builtin.uri:
+    url: http://localhost/x
+    unix_socket: /tmp/moole-synthetic.sock

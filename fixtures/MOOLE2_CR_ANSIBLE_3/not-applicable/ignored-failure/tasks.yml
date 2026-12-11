@@ -1,0 +1,7 @@
+- name: MOOLE2_CR_ANSIBLE_3__not-applicable__ignored-failure
+  block:
+  - name: Synthetic change
+    ansible.builtin.file:
+      path: /tmp/moole-synthetic-state
+      state: touch
+  ignore_errors: true

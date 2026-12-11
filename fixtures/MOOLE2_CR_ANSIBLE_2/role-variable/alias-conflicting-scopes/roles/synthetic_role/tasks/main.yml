@@ -1,0 +1,14 @@
+- name: First scope
+  vars:
+    download_url: http://service.example.invalid/x
+  block:
+    - &shared_task
+      name: MOOLE2_CR_ANSIBLE_2__role-variable__alias-conflicting-scopes
+      ansible.builtin.get_url:
+        url: "{{ download_url }}"
+        dest: /tmp/moole-synthetic-artifact
+- name: Second scope
+  vars:
+    download_url: https://service.example.invalid/x
+  block:
+    - *shared_task

@@ -1,0 +1,9 @@
+- name: Synthetic play wrapper
+  hosts: synthetic_hosts
+  gather_facts: false
+  handlers:
+  - name: MOOLE2_CR_ANSIBLE_2__fp-challenge__unrelated-option
+    ansible.builtin.get_url:
+      url: https://service.example.invalid/resource
+      dest: /tmp/moole-synthetic-artifact
+      force: true

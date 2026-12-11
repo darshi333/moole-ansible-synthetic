@@ -1,0 +1,13 @@
+- name: Synthetic recovery wrapper
+  block:
+  - name: Read-only probe
+    ansible.builtin.debug:
+      msg: synthetic
+  rescue:
+  - name: MOOLE2_CR_ANSIBLE_3__fn-challenge__action-change
+    block:
+    - name: Action change
+      action:
+        module: ansible.builtin.copy
+        dest: /tmp/moole-synthetic-state
+        content: synthetic

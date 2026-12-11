@@ -1,0 +1,2 @@
+- name: MOOLE_CR_ANSIBLE_6__semantic-extra__shell-upgrade
+  ansible.builtin.shell: sudo -E apt-get --force-yes upgrade

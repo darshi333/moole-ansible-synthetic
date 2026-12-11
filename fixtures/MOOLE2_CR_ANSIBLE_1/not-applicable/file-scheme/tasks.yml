@@ -1,0 +1,3 @@
+- name: MOOLE2_CR_ANSIBLE_1__not-applicable__file-scheme
+  uri:
+    url: file:///tmp/moole-synthetic-source

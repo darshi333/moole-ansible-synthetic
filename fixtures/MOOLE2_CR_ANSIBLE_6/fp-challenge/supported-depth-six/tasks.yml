@@ -1,0 +1,17 @@
+- name: Synthetic nesting wrapper 5
+  block:
+  - name: Synthetic nesting wrapper 4
+    block:
+    - name: Synthetic nesting wrapper 3
+      block:
+      - name: Synthetic nesting wrapper 2
+        block:
+        - name: Synthetic nesting wrapper 1
+          block:
+          - name: Synthetic nesting wrapper 0
+            block:
+            - name: MOOLE2_CR_ANSIBLE_6__fp-challenge__supported-depth-six
+              dnf:
+                name: https://packages.example.invalid/synthetic.rpm
+                state: present
+                validate_certs: true

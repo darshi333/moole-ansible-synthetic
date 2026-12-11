@@ -1,0 +1,4 @@
+- name: MOOLE2_CR_ANSIBLE_3__not-applicable__plain-task
+  ansible.builtin.file:
+    path: /tmp/moole-synthetic-state
+    state: touch

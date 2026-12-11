@@ -1,0 +1,11 @@
+- name: Synthetic recovery wrapper
+  block:
+  - name: Read-only probe
+    ansible.builtin.debug:
+      msg: synthetic
+  always:
+  - name: MOOLE2_CR_ANSIBLE_4__fn-challenge__always-context
+    dnf:
+      name: synthetic-package
+      state: present
+      disable_gpg_check: true

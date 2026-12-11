@@ -1,0 +1,9 @@
+- name: Synthetic play wrapper
+  hosts: synthetic_hosts
+  gather_facts: false
+  handlers:
+  - name: MOOLE_CR_ANSIBLE_1__tp-target__local-action-mapping
+    local_action:
+      module: uri
+      url: https://service.example.invalid/resource
+      validate_certs: false

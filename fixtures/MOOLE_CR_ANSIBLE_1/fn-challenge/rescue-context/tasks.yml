@@ -1,0 +1,10 @@
+- name: Synthetic recovery wrapper
+  block:
+  - name: Read-only probe
+    ansible.builtin.debug:
+      msg: synthetic
+  rescue:
+  - name: MOOLE_CR_ANSIBLE_1__fn-challenge__rescue-context
+    ansible.legacy.uri:
+      url: https://service.example.invalid/resource
+      validate_certs: false

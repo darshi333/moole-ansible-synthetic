@@ -1,0 +1,41 @@
+- name: Recovery wrapper 7
+  block:
+  - &id001
+    name: Synthetic debug only
+    ansible.builtin.debug:
+      msg: synthetic
+  rescue:
+  - name: Recovery wrapper 6
+    block:
+    - *id001
+    rescue:
+    - name: Recovery wrapper 5
+      block:
+      - *id001
+      rescue:
+      - name: Recovery wrapper 4
+        block:
+        - *id001
+        rescue:
+        - name: Recovery wrapper 3
+          block:
+          - *id001
+          rescue:
+          - name: Recovery wrapper 2
+            block:
+            - *id001
+            rescue:
+            - name: Recovery wrapper 1
+              block:
+              - *id001
+              rescue:
+              - name: Recovery wrapper 0
+                block:
+                - *id001
+                rescue:
+                - name: MOOLE2_CR_ANSIBLE_3__selector-boundary__beyond-recovery-depth
+                  block:
+                  - name: Synthetic change
+                    ansible.builtin.file:
+                      path: /tmp/moole-synthetic-state
+                      state: touch

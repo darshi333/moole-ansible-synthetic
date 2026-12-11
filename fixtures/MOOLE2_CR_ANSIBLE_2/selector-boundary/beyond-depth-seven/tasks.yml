@@ -1,0 +1,18 @@
+- name: Synthetic nesting wrapper 6
+  block:
+  - name: Synthetic nesting wrapper 5
+    block:
+    - name: Synthetic nesting wrapper 4
+      block:
+      - name: Synthetic nesting wrapper 3
+        block:
+        - name: Synthetic nesting wrapper 2
+          block:
+          - name: Synthetic nesting wrapper 1
+            block:
+            - name: Synthetic nesting wrapper 0
+              block:
+              - name: MOOLE2_CR_ANSIBLE_2__selector-boundary__beyond-depth-seven
+                ansible.builtin.get_url:
+                  url: http://service.example.invalid/resource
+                  dest: /tmp/moole-synthetic-artifact

@@ -1,0 +1,6 @@
+- name: MOOLE2_CR_ANSIBLE_4__fn-challenge__args-insecure
+  ansible.builtin.dnf: null
+  args:
+    name: synthetic-package
+    state: present
+    disable_gpg_check: true

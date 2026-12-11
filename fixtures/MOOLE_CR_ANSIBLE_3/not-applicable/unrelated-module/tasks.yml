@@ -1,0 +1,3 @@
+- name: MOOLE_CR_ANSIBLE_3__not-applicable__unrelated-module
+  ansible.builtin.debug:
+    msg: synthetic unrelated module

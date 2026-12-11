@@ -1,0 +1,11 @@
+- name: MOOLE_CR_ANSIBLE_3__semantic-extra__play-module-defaults
+  hosts: synthetic_hosts
+  gather_facts: false
+  module_defaults:
+    ansible.builtin.yum:
+      validate_certs: false
+  tasks:
+  - name: Synthetic child
+    ansible.builtin.yum:
+      name: https://packages.example.invalid/synthetic.rpm
+      state: present

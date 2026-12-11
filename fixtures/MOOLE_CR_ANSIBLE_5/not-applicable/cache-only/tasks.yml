@@ -1,0 +1,4 @@
+- name: MOOLE_CR_ANSIBLE_5__not-applicable__cache-only
+  ansible.builtin.apt:
+    allow_unauthenticated: true
+    update_cache: true

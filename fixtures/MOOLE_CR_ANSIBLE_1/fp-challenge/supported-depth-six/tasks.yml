@@ -1,0 +1,16 @@
+- name: Synthetic nesting wrapper 5
+  block:
+  - name: Synthetic nesting wrapper 4
+    block:
+    - name: Synthetic nesting wrapper 3
+      block:
+      - name: Synthetic nesting wrapper 2
+        block:
+        - name: Synthetic nesting wrapper 1
+          block:
+          - name: Synthetic nesting wrapper 0
+            block:
+            - name: MOOLE_CR_ANSIBLE_1__fp-challenge__supported-depth-six
+              uri:
+                url: https://service.example.invalid/resource
+                validate_certs: true

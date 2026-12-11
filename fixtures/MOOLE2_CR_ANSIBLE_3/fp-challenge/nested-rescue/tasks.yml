@@ -1,0 +1,13 @@
+- name: MOOLE2_CR_ANSIBLE_3__fp-challenge__nested-rescue
+  block:
+  - name: Synthetic change
+    ansible.builtin.file:
+      path: /tmp/moole-synthetic-state
+      state: touch
+  rescue:
+  - name: Nested recovery
+    block:
+    - name: Synthetic cleanup
+      ansible.builtin.file:
+        path: /tmp/moole-synthetic-state
+        state: absent

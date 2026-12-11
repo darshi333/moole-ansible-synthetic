@@ -1,0 +1,5 @@
+- name: MOOLE2_CR_ANSIBLE_6__not-applicable__remove-rpm
+  ansible.builtin.dnf:
+    name: https://packages.example.invalid/synthetic.rpm
+    state: absent
+    validate_certs: false

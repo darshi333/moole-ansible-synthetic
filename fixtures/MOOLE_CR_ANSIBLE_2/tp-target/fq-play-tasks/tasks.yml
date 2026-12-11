@@ -1,0 +1,9 @@
+- name: Synthetic play wrapper
+  hosts: synthetic_hosts
+  gather_facts: false
+  tasks:
+  - name: MOOLE_CR_ANSIBLE_2__tp-target__fq-play-tasks
+    ansible.builtin.get_url:
+      url: https://service.example.invalid/resource
+      dest: /tmp/moole-synthetic-artifact
+      validate_certs: false

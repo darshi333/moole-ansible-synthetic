@@ -1,0 +1,9 @@
+- name: Synthetic play wrapper
+  hosts: synthetic_hosts
+  gather_facts: false
+  pre_tasks:
+  - name: MOOLE2_CR_ANSIBLE_6__tp-target__legacy-pre-tasks
+    ansible.legacy.dnf:
+      name: https://packages.example.invalid/synthetic.rpm
+      state: present
+      validate_certs: 'no'

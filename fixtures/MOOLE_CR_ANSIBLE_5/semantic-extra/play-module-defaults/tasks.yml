@@ -1,0 +1,11 @@
+- name: MOOLE_CR_ANSIBLE_5__semantic-extra__play-module-defaults
+  hosts: synthetic_hosts
+  gather_facts: false
+  module_defaults:
+    ansible.builtin.apt:
+      allow_unauthenticated: true
+  tasks:
+  - name: Synthetic child
+    ansible.builtin.apt:
+      name: synthetic-package
+      state: present

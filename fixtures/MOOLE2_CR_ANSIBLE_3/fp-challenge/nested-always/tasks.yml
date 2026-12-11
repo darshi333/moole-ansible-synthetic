@@ -1,0 +1,17 @@
+- name: Synthetic play wrapper
+  hosts: synthetic_hosts
+  gather_facts: false
+  tasks:
+  - name: MOOLE2_CR_ANSIBLE_3__fp-challenge__nested-always
+    block:
+    - name: Synthetic change
+      ansible.builtin.file:
+        path: /tmp/moole-synthetic-state
+        state: touch
+    always:
+    - name: Nested cleanup
+      block:
+      - name: Synthetic cleanup
+        ansible.builtin.file:
+          path: /tmp/moole-synthetic-state
+          state: absent

@@ -1,0 +1,5 @@
+- name: MOOLE2_CR_ANSIBLE_6__unknown__invalid-option
+  ansible.builtin.dnf:
+    name: https://packages.example.invalid/synthetic.rpm
+    state: present
+    validate_certs: not-a-boolean

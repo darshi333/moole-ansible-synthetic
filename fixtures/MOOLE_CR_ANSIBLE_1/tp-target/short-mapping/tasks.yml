@@ -1,0 +1,4 @@
+- name: MOOLE_CR_ANSIBLE_1__tp-target__short-mapping
+  uri:
+    url: https://service.example.invalid/resource
+    validate_certs: false

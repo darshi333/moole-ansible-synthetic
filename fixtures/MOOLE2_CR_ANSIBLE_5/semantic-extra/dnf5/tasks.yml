@@ -1,0 +1,5 @@
+- name: MOOLE2_CR_ANSIBLE_5__semantic-extra__dnf5
+  dnf5:
+    name: synthetic-package
+    state: present
+    sslverify: false

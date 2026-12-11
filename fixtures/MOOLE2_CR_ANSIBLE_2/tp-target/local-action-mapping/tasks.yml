@@ -1,0 +1,9 @@
+- name: Synthetic play wrapper
+  hosts: synthetic_hosts
+  gather_facts: false
+  handlers:
+  - name: MOOLE2_CR_ANSIBLE_2__tp-target__local-action-mapping
+    local_action:
+      module: get_url
+      url: http://service.example.invalid/resource
+      dest: /tmp/moole-synthetic-artifact

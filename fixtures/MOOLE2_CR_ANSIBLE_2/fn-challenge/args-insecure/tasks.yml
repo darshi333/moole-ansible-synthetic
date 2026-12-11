@@ -1,0 +1,5 @@
+- name: MOOLE2_CR_ANSIBLE_2__fn-challenge__args-insecure
+  ansible.builtin.get_url: null
+  args:
+    url: http://service.example.invalid/resource
+    dest: /tmp/moole-synthetic-artifact

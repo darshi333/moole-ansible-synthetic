@@ -1,0 +1,5 @@
+- name: MOOLE2_CR_ANSIBLE_6__not-applicable__repository-package
+  ansible.builtin.dnf:
+    name: synthetic-package
+    state: present
+    validate_certs: false

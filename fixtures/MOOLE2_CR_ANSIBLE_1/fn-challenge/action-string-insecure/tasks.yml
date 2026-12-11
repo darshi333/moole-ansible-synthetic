@@ -1,0 +1,2 @@
+- name: MOOLE2_CR_ANSIBLE_1__fn-challenge__action-string-insecure
+  action: ansible.builtin.uri url=http://service.example.invalid/resource

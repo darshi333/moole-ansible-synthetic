@@ -1,0 +1,11 @@
+- name: Synthetic recovery wrapper
+  block:
+  - name: Read-only probe
+    ansible.builtin.debug:
+      msg: synthetic
+  rescue:
+  - name: MOOLE2_CR_ANSIBLE_5__fn-challenge__rescue-context
+    ansible.legacy.dnf:
+      name: synthetic-package
+      state: present
+      sslverify: false

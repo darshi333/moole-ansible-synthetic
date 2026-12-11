@@ -1,0 +1,5 @@
+- name: MOOLE2_CR_ANSIBLE_1__tn-target__task-module-defaults
+  ansible.builtin.uri: {}
+  module_defaults:
+    ansible.builtin.uri:
+      url: https://service.example.invalid/resource

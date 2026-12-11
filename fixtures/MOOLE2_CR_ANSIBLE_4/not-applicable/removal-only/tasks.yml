@@ -1,0 +1,5 @@
+- name: MOOLE2_CR_ANSIBLE_4__not-applicable__removal-only
+  ansible.builtin.dnf:
+    name: synthetic-package
+    state: absent
+    disable_gpg_check: true

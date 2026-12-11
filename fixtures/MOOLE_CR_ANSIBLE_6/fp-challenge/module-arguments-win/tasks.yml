@@ -1,0 +1,7 @@
+- name: MOOLE_CR_ANSIBLE_6__fp-challenge__module-arguments-win
+  ansible.builtin.apt:
+    name: synthetic-package
+    state: present
+    force: false
+  args:
+    force: true

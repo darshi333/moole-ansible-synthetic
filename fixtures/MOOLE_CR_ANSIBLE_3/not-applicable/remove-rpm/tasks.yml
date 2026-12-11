@@ -1,0 +1,5 @@
+- name: MOOLE_CR_ANSIBLE_3__not-applicable__remove-rpm
+  ansible.builtin.yum:
+    name: https://packages.example.invalid/synthetic.rpm
+    state: absent
+    validate_certs: false

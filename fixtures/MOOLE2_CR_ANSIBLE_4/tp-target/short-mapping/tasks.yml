@@ -1,0 +1,5 @@
+- name: MOOLE2_CR_ANSIBLE_4__tp-target__short-mapping
+  dnf:
+    name: synthetic-package
+    state: present
+    disable_gpg_check: true

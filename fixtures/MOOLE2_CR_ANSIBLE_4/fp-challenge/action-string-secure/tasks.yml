@@ -1,0 +1,2 @@
+- name: MOOLE2_CR_ANSIBLE_4__fp-challenge__action-string-secure
+  action: ansible.builtin.dnf name=synthetic-package state=present disable_gpg_check=false

@@ -1,0 +1,4 @@
+- name: MOOLE_CR_ANSIBLE_1__not-applicable__non-tls-transfer
+  ansible.builtin.uri:
+    url: ftp://service.example.invalid/x
+    validate_certs: false

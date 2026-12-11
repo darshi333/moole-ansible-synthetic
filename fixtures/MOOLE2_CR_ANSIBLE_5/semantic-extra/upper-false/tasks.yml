@@ -1,0 +1,5 @@
+- name: MOOLE2_CR_ANSIBLE_5__semantic-extra__upper-false
+  ansible.builtin.dnf:
+    name: synthetic-package
+    state: present
+    sslverify: 'FALSE'
